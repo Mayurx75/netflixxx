@@ -97,6 +97,7 @@ src/
 
 The app uses the OMDB API for movie data:
 - Base URL: `https://www.omdbapi.com/`
+- Live Link: `https://deluxe-mousse-f95680.netlify.app/login`
 - Search endpoint: `?apikey={KEY}&s={query}&page={page}`
 - Details endpoint: `?apikey={KEY}&i={imdbID}&plot=full`
 
