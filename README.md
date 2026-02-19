@@ -51,7 +51,7 @@ A modern Netflix-style movie web application built with React.js, featuring auth
    const API_KEY = 'your-actual-api-key-here';
    ```
    
-   Get your API key from: https://www.omdbapi.com/apikey.aspx
+   Get your API key from: https://www.omdbapi.com/apikey.aspx'
    Live Link: https://deluxe-mousse-f95680.netlify.app/login
 
 4. **Start Development Server**
